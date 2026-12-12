@@ -1,0 +1,139 @@
+% Adapted from the supplied IEEE Conference Template v1.1.
+% Requires ieeeconf.cls v1.1 and the associated template files.
+\documentclass[10pt]{ieeeconf}
+\usepackage{bm}
+\usepackage{siunitx}
+\robustify\bfseries
+\usepackage{booktabs}
+\usepackage[capitalize,nameinlink]{cleveref}
+\crefname{equation}{}{}
+\Crefname{equation}{Equation}{Equations}
+\newcommand{\RR}{\mathbb{R}}
+
+\title{Airborne LiDAR Data Analysis: A Short Review of the State of the Art}
+
+\addauthor{Victor F. Caipo}{1}
+\addaffiliation{1}{University of Ulm, Ulm, Germany}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+    Abstract ...
+\end{abstract}
+
+\begin{IEEEkeywords}
+    Convolutional neural networks, data fusion, LiDAR ...
+\end{IEEEkeywords}
+
+\section{Introduction}
+LiDAR is an active remote sensing technology that determines ranges 
+by emitting laser pulses toward a target and detecting the 
+backscattered optical signals [2:2]. 
+An airborne LiDAR system consists of an airborne platform, which is 
+used to fly a LiDAR sensor over an area of interest [1:568]. The LiDAR
+ sensor generates short width laser pulses, transmits these toward 
+ ground, and obtains useful information. [1:568]. 
+LiDAR data processing is complicated and impossible to uniform. 
+LiDAR by itself has many ways to be classified for example according 
+to the acquisition platform , measurement technique, measure principle,
+ etc. That's why is important to take a look to the differents forms 
+ of classifications. Here we are focusing on Airborne lidar, so we 
+ are covering the classification according to have taken data from 
+ by airborne.
+
+Airborne Lidar System, estructure [2]
+
+\section{Low-level LiDAR Processing}
+    \subsection{Raw Data}
+        \subsubsection{Raw Lidar Waveform}
+        \subsubsection{3D Point Cloud}
+        [2] 
+        \subsubsection{Raw Lidar Full-waveform}[4]
+
+    \subsection{Machine learning in Low-level Processing}    
+    [3] Forest Variable Estimation
+
+\section{High-level LiDAR Processing}
+    \subsection{Visualization of Lidar Data}
+    \subsection{Processing Lidar for Scene Understanding}
+    [2]
+    \subsection{Machine learning in High-level Processing}
+    [3] Flood susceptibility mapping
+
+\section{Benchmark}
+LiDAR processing paradigms are evaluated by classification performance; traditional heuristics, machine learning, and CNNs compete directly on standardized benchmarks for semantic scene understanding (see \cref{tab:benchmark}).
+
+\begin{table}[t]
+\centering
+\caption{Benchmark comparison}
+\label{tab:benchmark}
+\begin{tabular}{p{0.19\columnwidth}p{0.37\columnwidth}p{0.34\columnwidth}}
+\toprule
+\textbf{Processing method} & \textbf{Functionality} & \textbf{Accuracy} \\
+\midrule
+Traditional method &
+Focuses on identifying one object at a time \cite[p.~572]{r1}. &
+Overall accurm9acy is difficult to evaluate, as no unified algorithm extracts all terrain, building, tree, and road features \cite[p.~572]{r1}. \\
+\midrule
+Convolutional neural network method &
+CNNs extract multiscale feature hierarchies, mapping low-level primitives (edges, corners) to high-level semantic objects in deeper layers \cite[p.~261]{r4}. &
+Reported classification accuracies range from 85\% to 92.5\%, with kappa values ranging from 75\% to 83.5\% across different input-data cases \cite[p.~575]{r1}. \\
+\midrule
+Visual analytics-based approach &
+A visual analytic framework enables visualization and data analytics in an interleaved manner \cite{r14}. &
+Accuracy varies with tool architecture; visual analytics frameworks are valued by domain experts for their utility and potential for task-agnostic extension \cite{r14}. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Conclusion}
+
+
+\begin{thebibliography}{12}
+
+    \bibitem{r1} B. Lohani and S. Ghosh, ``Airborne LiDAR technology: A review of 
+    data collection and processing systems,'' \emph{The National Academy of Sciences}
+    , Nov. 2017, doi: 10.1007/s40010-017-0435-9.
+    \bibitem{r2} X. Li, C. Liu, Z. Wang, X. Xie, D. Li, and L. Xu, ``Airborne LiDAR:
+    State-of-the-art of system design, technology and application,'' 
+    \emph{Measurement Science and Technology}, vol. 32, 032002, Dec. 2020, 
+    doi: 10.1088/1361-6501/abc867.
+    \bibitem{r3} J. M. A. Opella and A. A. Hernandez, ``Developing a flood risk 
+    assessment using support vector machine and convolutional neural network: A 
+    conceptual framework,'' in \emph{IEEE International Colloquium on Signal 
+    Processing \& its Applications}, Mar. 2019.
+    \bibitem{r4} A. Chauve, C. Mallet, F. Bretar, S. Durrieu, M. P. Deseilligny, 
+    and W. Puech, ``Processing full-waveform LiDAR data: Modelling raw signals,'' 
+    in \emph{ISPRS Workshop on Laser Scanning 2007 and SilviLaser 2007}, Sep. 2007.
+    \bibitem{r5} C. Mallet, U. Soergel, and F. Bretar, ``Analysis of full-waveform
+    LiDAR data for classification of urban areas,'' in \emph{ISPRS Congress 2008},
+    Jul. 2008.
+    \bibitem{r6} W. Y. Yan, A. Shaker, A. Habib, and A. P. Kersting, ``Improving 
+    classification accuracy of airborne LiDAR intensity data by geometric calibration
+    and radiometric correction,'' \emph{ISPRS Journal of Photogrammetry and Remote 
+    Sensing}, Nov. 2011.
+    \bibitem{r7} W. Y. Yan and A. Shaker, ``Radiometric correction and normalization
+    of airborne LiDAR intensity data for improving land-cover classification,'' 
+    \emph{IEEE Transactions on Geoscience and Remote Sensing}, vol. 52, Dec. 2014.
+    \bibitem{r8} A. G. Kashani, M. J. Olsen, C. E. Parrish, and N. Wilson, ``A 
+    review of LiDAR radiometric processing: From ad hoc intensity correction to 
+    rigorous radiometric calibration,'' \emph{Sensors}, 2015, doi: 
+    10.3390/s151128099.
+    \bibitem{r9} C. Oehlke, R. Richter, and J. Döllner, ``Automatic detection and 
+    large-scale visualization of trees for digital landscapes and city models based
+    on 3D point clouds,'' Hasso Plattner Institute, University of Potsdam.
+    \bibitem{r10} B. Kumari and J. Sreevalsan-Nair, ``An interactive visual 
+    analytic tool for semantic classification of 3D urban LiDAR point cloud,'' 
+    International Institute of Information Technology Bangalore.
+    \bibitem{r11} P. Fernandez, A. Cuartero, F. Broncano, and P. Rodriguez, ``
+    MyLiDAR: Improving LiDAR data processing and analysis with a comprehensive 
+    open-source QGIS plugin,'' \emph{Earth Science Informatics}, 2026, doi: 
+    10.1007/s12145-026-02126-6.
+    \bibitem{r12} I. Toschi, F. Remondino, R. Rothe, and K. Klimek, ``Combining 
+    airborne oblique camera and LiDAR sensors: Investigation and new perspectives,
+    '' \emph{The International Archives of the Photogrammetry, Remote Sensing and 
+    Spatial Information Sciences}, vol. XLII, Oct. 2018, doi: 10.5194/isprs-archives
+    -XLII-1-437-2018.
+    \end{thebibliography}
+
+\end{document}
