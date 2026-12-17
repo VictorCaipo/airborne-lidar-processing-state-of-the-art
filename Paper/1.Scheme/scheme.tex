@@ -1,0 +1,47 @@
+\documentclass[tikz,border = 2pt]{standalone}
+
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning}
+
+\begin{document}
+
+\begin{tikzpicture}[
+    box/.style={
+        rectangle,
+        draw,
+        rounded corners,
+        minimum width=5.8cm,
+        minimum height=1.05cm,
+        align=center
+    },
+    arrow/.style={
+        -{Stealth},
+        thick
+    },
+    node distance=1.1cm
+]
+
+\node[box] (acquisition)
+{Data Acquisition and Registration};
+
+\node[box, below=of acquisition] (generation)
+{Point Cloud Generation};
+
+\node[box, below=of generation] (processing)
+{Low-Level Data Processing};
+
+\node[box, below=of processing] (analysis)
+{High-Level Data Analysis};
+
+% Main connections
+\draw[arrow] (acquisition.south) -- (generation.north);
+\draw[arrow] (generation.south) -- (processing.north);
+\draw[arrow] (processing.south) -- (analysis.north);
+
+% Direct connection
+\draw[arrow, rounded corners=4pt]
+    (acquisition.east) -- ++(1.2,0) |- (processing.east);
+
+\end{tikzpicture}
+
+\end{document}

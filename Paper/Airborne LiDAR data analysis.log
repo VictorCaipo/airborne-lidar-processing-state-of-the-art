@@ -1,10 +1,10 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.11.1)  11 DEC 2026 20:42
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.11.1)  17 DEC 2026 23:57
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**"d:/1.Disco Victor Caipo/1.Estudios y Proyectos/2.Somersemester 2026 TUC Chemnitz/3.Grundlagen_Forschungsorientierung/1.final_project/Archivo Latex/Airborne LiDAR data analysis.tex"
-(d:/1.Disco Victor Caipo/1.Estudios y Proyectos/2.Somersemester 2026 TUC Chemnitz/3.Grundlagen_Forschungsorientierung/1.final_project/Archivo Latex/Airborne LiDAR data analysis.tex
+**"d:/1.Disco Victor Caipo/1.Estudios y Proyectos/3.Proyectos/3.airborne-lidar-processing-state-of-the-art/Paper/Airborne LiDAR data analysis.tex"
+(d:/1.Disco Victor Caipo/1.Estudios y Proyectos/3.Proyectos/3.airborne-lidar-processing-state-of-the-art/Paper/Airborne LiDAR data analysis.tex
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-09-09>
 (ieeeconf.cls
@@ -433,31 +433,34 @@ Package cleveref Info: always capitalise cross-reference names on input line 785
 Package cleveref Info: include cross-reference names in hyperlinks on input line 7852.
 )
 ==> First Aid for cleveref.sty applied!
-Package translations Info: No language package found. I am going to use `english' as default language. on input line 17.
-(C:\Users\caipo\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\l3backend-pdftex.def
+(C:\Users\caipo\AppData\Local\Programs\MiKTeX\tex/latex/placeins\placeins.sty
+Package: placeins 2005/04/18  v 2.2
+)
+Package translations Info: No language package found. I am going to use `english' as default language. on input line 19.
+ (C:\Users\caipo\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\l3backend-pdftex.def
 File: l3backend-pdftex.def 2026-09-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count344
 ) (Airborne LiDAR data analysis.aux)
 \openout1 = `"Airborne LiDAR data analysis.aux"'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 19.
+LaTeX Font Info:    ... okay on input line 19.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 19.
+LaTeX Font Info:    ... okay on input line 19.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 19.
+LaTeX Font Info:    ... okay on input line 19.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 19.
+LaTeX Font Info:    ... okay on input line 19.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 19.
+LaTeX Font Info:    ... okay on input line 19.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 19.
+LaTeX Font Info:    ... okay on input line 19.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 19.
+LaTeX Font Info:    ... okay on input line 19.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 19.
+LaTeX Font Info:    ... okay on input line 19.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 19.
+LaTeX Font Info:    ... okay on input line 19.
 
 -- Lines per column: 56 (exact).
 (C:\Users\caipo\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
@@ -475,128 +478,32 @@ LaTeX Font Info:    ... okay on input line 17.
 \everyMPtoPDFconversion=\toks27
 ) (C:\Users\caipo\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
- (C:\Users\caipo\AppData\Local\Programs\MiKTeX\tex/latex/grfext\grfext.sty
-Package: grfext 2019/12/03 v1.3 Manage graphics extensions (HO)
-)
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
-Package grfext Info: Graphics extension search list:
-(grfext)             [.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps]
-(grfext)             \AppendGraphicsExtensions on input line 504.
  (C:\Users\caipo\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-Package hyperref Info: Link coloring ON on input line 17.
+Package hyperref Info: Link coloring ON on input line 19.
  (C:\Users\caipo\AppData\Local\Programs\MiKTeX\tex/latex/translations/dicts\translations-basic-dictionary-english.trsl
 File: translations-basic-dictionary-english.trsl (english translation file `translations-basic-dictionary')
 )
-Package translations Info: loading dictionary `translations-basic-dictionary' for `english'. on input line 17.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 18.
+Package translations Info: loading dictionary `translations-basic-dictionary' for `english'. on input line 19.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 20.
  (C:\Users\caipo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 18.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 20.
  (C:\Users\caipo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-Underfull \hbox (badness 10000) in paragraph at lines 72--72
-[]|\OT1/ptm/b/n/8 Processing
- []
+<1.Scheme/scheme.pdf, id=4, 203.96902pt x 218.99615pt>
+File: 1.Scheme/scheme.pdf Graphic file (type pdf)
+<use 1.Scheme/scheme.pdf>
+Package pdftex.def Info: 1.Scheme/scheme.pdf  used on input line 46.
+(pdftex.def)             Requested size: 154.80157pt x 166.21825pt.
+ [1{C:/Users/caipo/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/caipo/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 74--74
-[]|\OT1/ptm/m/n/8 Traditional
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 76--77
-[]|\OT1/ptm/m/n/8 Overall ac-curm9acy is
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 76--77
-\OT1/ptm/m/n/8 and road fea-tures [[][]1[][],
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 78--78
-[]|\OT1/ptm/m/n/8 Convolutional
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 78--78
-\OT1/ptm/m/n/8 neu-ral
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 78--78
-\OT1/ptm/m/n/8 net-work
- []
-
-
-Underfull \hbox (badness 7451) in paragraph at lines 79--79
-\OT1/ptm/m/n/8 ture hi-er-ar-chies, map-ping
- []
-
-
-Underfull \hbox (badness 3657) in paragraph at lines 80--81
-\OT1/ptm/m/n/8 ues rang-ing from 75%
- []
-
-
-Underfull \hbox (badness 2359) in paragraph at lines 80--81
-\OT1/ptm/m/n/8 to 83.5% across dif-fer-
- []
-
-
-Underfull \hbox (badness 1845) in paragraph at lines 80--81
-\OT1/ptm/m/n/8 ent input-data cases [[][]1[][],
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 82--82
-[]|\OT1/ptm/m/n/8 Visual
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 82--82
-\OT1/ptm/m/n/8 analytics-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 82--82
-\OT1/ptm/m/n/8 based
- []
-
-
-LaTeX Warning: Citation `r14' on page 1 undefined on input line 83.
-
-
-Underfull \hbox (badness 5036) in paragraph at lines 83--83
-[]|\OT1/ptm/m/n/8 A vi-sual an-a-lytic frame-
- []
-
-
-Underfull \hbox (badness 1888) in paragraph at lines 83--83
-\OT1/ptm/m/n/8 work en-ables vi-su-al-iza-tion
- []
-
-
-LaTeX Warning: Citation `r14' on page 1 undefined on input line 84.
-
-
-Underfull \hbox (badness 2653) in paragraph at lines 84--85
-\OT1/ptm/m/n/8 ued by do-main ex-perts
- []
-
-
-Overfull \hbox (10.79846pt too wide) in paragraph at lines 70--87
- [][] 
- []
-
-[1{C:/Users/caipo/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/caipo/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}
-
-
-]
+ <./1.Scheme/scheme.pdf>] [2]
 
 ** Conference Paper **
 Before submitting the final camera ready copy, remember to:
@@ -608,30 +515,24 @@ Before submitting the final camera ready copy, remember to:
  uses only Type 1 fonts and that every step in the generation
  process uses the appropriate paper size.
 
-[2
-
-] (Airborne LiDAR data analysis.aux)
+[3] (Airborne LiDAR data analysis.aux)
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-09-09>
  ***********
-
-
-LaTeX Warning: There were undefined references.
-
  ) 
 Here is how much of TeX's memory you used:
- 17443 strings out of 467392
- 352487 string characters out of 5405639
- 784256 words of memory out of 5000000
- 46592 multiletter control sequences out of 15000+600000
- 672804 words of font info for 127 fonts, out of 8000000 for 9000
+ 17467 strings out of 467392
+ 352590 string characters out of 5405639
+ 775256 words of memory out of 5000000
+ 46606 multiletter control sequences out of 15000+600000
+ 675699 words of font info for 138 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 89i,9n,93p,469b,1174s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Users/caipo/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/caipo/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmbi8a.pfb><C:/Users/caipo/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/caipo/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on "Airborne LiDAR data analysis.pdf" (2 pages, 73982 bytes).
+ 89i,9n,93p,901b,1031s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Users/caipo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/caipo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/caipo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/caipo/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/caipo/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmbi8a.pfb><C:/Users/caipo/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/caipo/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
+Output written on "Airborne LiDAR data analysis.pdf" (3 pages, 120311 bytes).
 PDF statistics:
- 73 PDF objects out of 1000 (max. 8388607)
- 30 named destinations out of 1000 (max. 500000)
- 1 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 109 PDF objects out of 1000 (max. 8388607)
+ 36 named destinations out of 1000 (max. 500000)
+ 6 words of extra memory for PDF output out of 10000 (max. 10000000)
 

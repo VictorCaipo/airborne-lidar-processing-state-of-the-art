@@ -6,6 +6,8 @@
 \robustify\bfseries
 \usepackage{booktabs}
 \usepackage[capitalize,nameinlink]{cleveref}
+\usepackage{graphicx}
+\usepackage{placeins}
 \crefname{equation}{}{}
 \Crefname{equation}{Equation}{Equations}
 \newcommand{\RR}{\mathbb{R}}
@@ -18,7 +20,7 @@
 \maketitle
 
 \begin{abstract}
-    Abstract ...
+    LiDAR is an active remote sensing technology widely used to acquire and analyze three-dimensional spatial data. However, the diversity of LiDAR systems and data representations has led to different processing approaches across the literature. This paper presents a short review of airborne LiDAR data analysis and proposes a classification of its main processing stages: data acquisition, point cloud generation, low-level processing, and high-level data analysis. It also examines selected processing techniques and the role of machine learning in LiDAR applications. The proposed framework provides a structured overview of existing methodologies while accounting for variations in sensor characteristics and analysis objectives.
 \end{abstract}
 
 \begin{IEEEkeywords}
@@ -33,59 +35,94 @@ An airborne LiDAR system consists of an airborne platform, which is
 used to fly a LiDAR sensor over an area of interest [1:568]. The LiDAR
  sensor generates short width laser pulses, transmits these toward 
  ground, and obtains useful information. [1:568]. 
-LiDAR data processing is complicated and impossible to uniform. 
-LiDAR by itself has many ways to be classified for example according 
-to the acquisition platform , measurement technique, measure principle,
- etc. That's why is important to take a look to the differents forms 
- of classifications. Here we are focusing on Airborne lidar, so we 
- are covering the classification according to have taken data from 
- by airborne.
+LiDAR technology encompasses diverse acquisition systems, measurement principles, data representations, and applications. As a result, processing approaches vary depending on sensor characteristics, recorded data, and analysis objectives. This diversity has led to numerous methodologies in the literature, without a universally adopted processing pipeline or standardized classification.
+This paper proposes a structured classification of LiDAR data processing and analysis, using airborne LiDAR as the primary reference. The framework organizes the main operations into four stages: data acquisition and recording, point cloud generation, low-level processing, and high-level data analysis. Although focused on airborne LiDAR, the classification may also be adapted to other LiDAR systems by considering their specific characteristics.
 
-Airborne Lidar System, estructure [2]
+\section{LiDAR Data Processing}
+This workflow was chosen to provide a general framework for organizing the different approaches found in the literature. It follows the progression from data acquisition to point cloud generation, processing, and high-level analysis, while allowing for variations depending on the LiDAR technology and the objectives of each study.
+The proposed data analysis workflow is shown in \Cref{fig:lidar_workflow}.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.3\textwidth]{1.Scheme/scheme.pdf}
+    \caption{Overview of the main stages of LiDAR data processing and analysis.}
+    \label{fig:lidar_workflow}
+\end{figure}
 
-\section{Low-level LiDAR Processing}
-    \subsection{Raw Data}
-        \subsubsection{Raw Lidar Waveform}
-        \subsubsection{3D Point Cloud}
-        [2] 
-        \subsubsection{Raw Lidar Full-waveform}[4]
 
-    \subsection{Machine learning in Low-level Processing}    
-    [3] Forest Variable Estimation
+\subsection{Data Acquisition and Registration}
+At this stage, the LiDAR system emits laser energy into the environment and records the energy reflected by surrounding objects. The way the received signal is recorded determines the type of LiDAR data obtained (e.g., discrete-return or full-waveform). Furthermore, the distance measurement principle determines the ranging method used (e.g., time-of-flight, triangulation, or phase shift).\par
+Full-waveform LiDAR systems record the entire backscattered signal of each laser pulse, preserving detailed information about the illuminated surfaces for subsequent processing and analysis [4].
 
-\section{High-level LiDAR Processing}
-    \subsection{Visualization of Lidar Data}
-    \subsection{Processing Lidar for Scene Understanding}
-    [2]
-    \subsection{Machine learning in High-level Processing}
-    [3] Flood susceptibility mapping
+\subsection{Point cloud generation}
+The next step is to obtain a set of three-dimensional spatial coordinates:
+\[P_i = (x_i, y_i, z_i).\]
+Depending on the signal recording technology, this stage may be reached through different approaches. Some studies do not explicitly generate a 3D point cloud and proceed directly to subsequent processing stages, as illustrated in \Cref{fig:lidar_workflow}.
+Lohani and Ghosh (2017) explain that a 3D point cloud is generated by combining the aircraft trajectory, obtained through GNSS and IMU measurements, with the laser ranges and scanning angles. This geolocation process determines the three-dimensional coordinates of each measured point. [1, p. 568]
+
+\subsection{Low-Level LiDAR Data Processing}
+At this stage, processing techniques are applied to improve the quality and consistency of the 3D point cloud data or, when working directly with the sensor measurements, the raw data.\par
+Low-level processing involves decomposing recorded waveforms into individual echoes through noise thresholding, peak detection and waveform fitting, allowing additional points to be extracted and improving point cloud density [4].
+Full-waveform processing involves decomposing recorded signals into individual echoes through mathematical modelling, enabling the detection of additional returns and the extraction of information about the illuminated targets [5].
+Terminology in LiDAR intensity processing varies across the literature, with terms such as *radiometric calibration*, *intensity normalization*, and *intensity correction* often used inconsistently. This lack of standardization complicates comparisons between studies. [8, p. 28100]
+Fernández-González et al. (2026) developed MyLiDAR, an open-source QGIS plugin that integrates LiDAR preprocessing tools, including point cloud cleaning, outlier removal, and noise removal. [11, pp. 3, 13]
+
+    \subsubsection{Geometric Calibration}
+    Geometric calibration aims to reduce systematic errors in LiDAR point cloud coordinates caused by inaccuracies in system parameters and measurements. In this study, the authors use a quasi-rigorous method to adjust point coordinates and derive corrected ranges and scan angles. [6, 36–37]
+    \subsubsection{Radiometric Correction}
+    {\raggedright Radiometric correction compensates for variations in LiDAR intensity caused by atmospheric attenuation, sensor-to-target range, and target-surface backscattering. The authors use the radar (range) equation to model these effects and correct the recorded intensity values. [6, 36–38]\par}
+    \subsubsection{Radiometric Normalization}
+    Radiometric normalization aims to reduce intensity differences between overlapping LiDAR flight strips. These differences may persist after radiometric correction, particularly due to the effects of Automatic Gain Control (AGC) in the sensor. [7, p. 7661]
+    Yan and Shaker (2014) propose a method based on Gaussian Mixture Models (GMM) and subhistogram matching to adjust the intensity distribution of one strip using another as a reference, improving consistency in overlapping regions. [7, pp. 7661–7663]
+    \subsubsection{Combining Airborne Oblique Camera and LiDAR Sensors}
+    Toschi et al. (2018) investigated the integration of airborne oblique imagery and LiDAR data, focusing on LiDAR calibration, quality control, and point cloud alignment. They also used LiDAR-derived 3D points to improve image aerial triangulation. [12, pp. 439, 441–442]
+
+\subsection{High-Level LiDAR Data Processing}
+At this stage, objects, structures, and environmental features are identified, characterized, and extracted from the LiDAR data.\par
+Furthermore, high-level data processing can incorporate Artificial Intelligence techniques, particularly Machine Learning, to perform more complex analyses on LiDAR-derived information. Applications include forest variable estimation, tree species classification, and flood susceptibility mapping [3].
+Machine Learning techniques, such as Support Vector Machines (SVM), can be applied to classify LiDAR point clouds into categories such as buildings, vegetation, natural ground, and artificial ground, using both geometric and waveform-derived features [5].
+Kumari and Sreevalsan-Nair (2015) proposed an interactive visual analytics framework that combines semantic classification with interactive visualization, allowing users to explore point cloud features and adjust classification parameters. [10, p. 2]
+
+    \subsubsection{Segmentation}
+    It is the process of partitioning a LiDAR point cloud into different groups based on specific properties, such as geometric or spatial characteristics. [1, 574]
+    Oehlke et al. (2015) proposed an approach to identify vegetation points and delineate individual trees by assigning a common identifier to points belonging to the same tree. [9, p. 153]
+    \subsubsection{Classification}
+    Classification is the process of assigning LiDAR data points to different classes according to their characteristics, in order to identify the objects or features they represent. [1, 575-576]
+    In their study, Yan et al. (2012) classify airborne LiDAR intensity data into five classes: trees, grass, barren land, buildings, and roads. They first generate intensity images from the LiDAR data and then apply a Gaussian Maximum Likelihood classifier. Their results show that geometric calibration and radiometric correction improve classification accuracy by approximately 9.4–12.8\%, depending on the classification scenario. [6, (37, 40–41)]
+    \subsubsection{Object Detection and Extraction}
+    Object detection and extraction refers to identifying and isolating specific objects or features from LiDAR data, such as buildings, trees, and roads. [1, 573-575]
+    \subsubsection{Feature Extraction and Parameter Estimation}
+    Feature extraction and parameter estimation involve deriving relevant characteristics from LiDAR data and using them to determine quantitative properties of objects or terrain, such as tree height, crown diameter, and biomass. [1, 574]
+    The authors also derived geometric and spectral properties for each tree, including position, height, crown diameter, crown cover area, mean NDVI, and leaf color characteristics. [9, p. 154]
+    \subsubsection{3D Reconstruction and Modelling}
+    3D reconstruction and modelling refers to generating three-dimensional representations of objects or environments from LiDAR-derived information, such as building models and digital representations of vegetation. [1, 573-574]
 
 \section{Benchmark}
 LiDAR processing paradigms are evaluated by classification performance; traditional heuristics, machine learning, and CNNs compete directly on standardized benchmarks for semantic scene understanding (see \cref{tab:benchmark}).
 
-\begin{table}[t]
+\begin{table}[!ht]
 \centering
 \caption{Benchmark comparison}
 \label{tab:benchmark}
-\begin{tabular}{p{0.19\columnwidth}p{0.37\columnwidth}p{0.34\columnwidth}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.18\columnwidth}@{\hspace{2pt}}>{\raggedright\arraybackslash}p{0.34\columnwidth}@{\hspace{2pt}}>{\raggedright\arraybackslash}p{0.34\columnwidth}@{}}
 \toprule
 \textbf{Processing method} & \textbf{Functionality} & \textbf{Accuracy} \\
 \midrule
 Traditional method &
 Focuses on identifying one object at a time \cite[p.~572]{r1}. &
-Overall accurm9acy is difficult to evaluate, as no unified algorithm extracts all terrain, building, tree, and road features \cite[p.~572]{r1}. \\
+Overall accuracy is difficult to evaluate, as no unified algorithm extracts all terrain, building, tree, and road features \cite[p.~572]{r1}. \\
 \midrule
 Convolutional neural network method &
 CNNs extract multiscale feature hierarchies, mapping low-level primitives (edges, corners) to high-level semantic objects in deeper layers \cite[p.~261]{r4}. &
 Reported classification accuracies range from 85\% to 92.5\%, with kappa values ranging from 75\% to 83.5\% across different input-data cases \cite[p.~575]{r1}. \\
 \midrule
 Visual analytics-based approach &
-A visual analytic framework enables visualization and data analytics in an interleaved manner \cite{r14}. &
-Accuracy varies with tool architecture; visual analytics frameworks are valued by domain experts for their utility and potential for task-agnostic extension \cite{r14}. \\
+A visual analytic framework enables visualization and data analytics in an interleaved manner \cite{r10}. &
+Accuracy varies with tool architecture; visual analytics frameworks are valued by domain experts for their utility and potential for task-agnostic extension \cite{r10}. \\
 \bottomrule
 \end{tabular}
 \end{table}
 
+\FloatBarrier
 \section{Conclusion}
 
 
