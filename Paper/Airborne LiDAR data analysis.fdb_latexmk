@@ -1,9 +1,9 @@
 # Fdb version 4
-["pdflatex"] 1797598133.45431 "d:/1.Disco Victor Caipo/1.Estudios y Proyectos/3.Proyectos/3.airborne-lidar-processing-state-of-the-art/Paper/Airborne LiDAR data analysis.tex" "Airborne LiDAR data analysis.pdf" "Airborne LiDAR data analysis" 1797598134.76905 0
-  "1.Scheme/scheme.pdf" 1797598108 49734 c52e330acbefb2f8bfe7615d20db6f7e ""
-  "Airborne LiDAR data analysis.aux" 1797598134 3603 ce56db8dfe21fd3391ecd06c1172008a "pdflatex"
-  "Airborne LiDAR data analysis.tex" 1797598132 15557 057a8fa6fbd9de824b4b391c3212e5c8 ""
-  "C:/Users/caipo/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1797497017 82535 0266753fb37a3d673c1d739765ad059f ""
+["pdflatex"] 1797623213.7184 "d:/1.Disco Victor Caipo/1.Estudios y Proyectos/3.Proyectos/3.airborne-lidar-processing-state-of-the-art/Paper/Airborne LiDAR data analysis.tex" "Airborne LiDAR data analysis.pdf" "Airborne LiDAR data analysis" 1797623214.92448 0
+  "1.Scheme/scheme.pdf" 1797622085 48563 16aa34fb89ea7918b9d0829e10ae0a38 ""
+  "Airborne LiDAR data analysis.aux" 1797623214 4310 afb8fdf1c3e18f132a51b4f2faa50743 "pdflatex"
+  "Airborne LiDAR data analysis.tex" 1797623213 17172 236520d3ccb819d715b32b1782e49f1f ""
+  "C:/Users/caipo/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1797622210 82535 0266753fb37a3d673c1d739765ad059f ""
   "C:/Users/caipo/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1793545544 13402713 94fbadb273fc229eed178de82aa20662 ""
   "C:/Users/caipo/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc" 1458473887 4993 80dc9bab7f31fb78a000ccfed0e27cab ""
   "C:/Users/caipo/AppData/Local/Programs/MiKTeX/fonts/tfm/adobe/times/ptmb7t.tfm" 1136790254 2172 fd0c924230362ff848a33632ed45dc23 ""
@@ -112,6 +112,7 @@
   "C:/Users/caipo/AppData/Local/Programs/MiKTeX/tex/latex/l3kernel/l3backend-pdftex.def" 1790000841 31824 60c8410f6fc024f189369cb45fa634af ""
   "C:/Users/caipo/AppData/Local/Programs/MiKTeX/tex/latex/lineno/lineno.sty" 1773583570 156060 5215e5556723efde95042c27de7c8740 ""
   "C:/Users/caipo/AppData/Local/Programs/MiKTeX/tex/latex/placeins/placeins.sty" 1113865200 4087 636308456f60d2b31cbf97867db5708d ""
+  "C:/Users/caipo/AppData/Local/Programs/MiKTeX/tex/latex/preprint/balance.sty" 1369148871 3453 d938ad2440edc1ea1c9042843580ec42 ""
   "C:/Users/caipo/AppData/Local/Programs/MiKTeX/tex/latex/psnfss/ot1ptm.fd" 1585253778 1007 15056f4a61917ceed3a44e4ac11fcc52 ""
   "C:/Users/caipo/AppData/Local/Programs/MiKTeX/tex/latex/refcount/refcount.sty" 1576433952 9878 9e94e8fa600d95f9c7731bb21dfb67a4 ""
   "C:/Users/caipo/AppData/Local/Programs/MiKTeX/tex/latex/rerunfilecheck/rerunfilecheck.sty" 1751104012 9684 a33a14b82ce60d6e77cb9be689d79ee6 ""
@@ -123,7 +124,7 @@
   "C:/Users/caipo/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "C:/Users/caipo/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "IEEEtran.cls" 1796842709 281957 5b2e4fa15b0f7eabb840ebf67df4c0f7 ""
-  "d:/1.Disco Victor Caipo/1.Estudios y Proyectos/3.Proyectos/3.airborne-lidar-processing-state-of-the-art/Paper/Airborne LiDAR data analysis.tex" 1797598132 15557 057a8fa6fbd9de824b4b391c3212e5c8 ""
+  "d:/1.Disco Victor Caipo/1.Estudios y Proyectos/3.Proyectos/3.airborne-lidar-processing-state-of-the-art/Paper/Airborne LiDAR data analysis.tex" 1797623213 17172 236520d3ccb819d715b32b1782e49f1f ""
   "ieeeconf.cls" 1796842699 18040 a463a606b68c52891fb169b63a2ae66f ""
   (generated)
   "Airborne LiDAR data analysis.aux"

@@ -57,16 +57,12 @@
 {High-Level Data Analysis};
 
 \node[subbox, below=of processing] (processing_sub1)
-{Full-waveform and echo processing};
-\node[subbox, below=of processing_sub1] (processing_sub2)
 {Geometric calibration};
-\node[subbox, below=of processing_sub2] (processing_sub3)
+\node[subbox, below=of processing_sub1] (processing_sub2)
 {Radiometric correction};
-\node[subbox, below=of processing_sub3] (processing_sub4)
+\node[subbox, below=of processing_sub2] (processing_sub3)
 {Radiometric normalization};
-\node[subbox, below=of processing_sub4] (processing_sub5)
-{Combining LiDAR and oblique-camera data};
-\node[recentbox, below=of processing_sub5] (processing_recent)
+\node[recentbox, below=of processing_sub3] (processing_recent)
 {LiDAR preprocessing tools (e.g., QGIS)};
 
 \node[subbox, below=of analysis] (analysis_sub1)
@@ -96,8 +92,6 @@
 \draw[arrow] (processing_bus_x |- processing_sub1.west) -- (processing_sub1.west);
 \draw[arrow] (processing_bus_x |- processing_sub2.west) -- (processing_sub2.west);
 \draw[arrow] (processing_bus_x |- processing_sub3.west) -- (processing_sub3.west);
-\draw[arrow] (processing_bus_x |- processing_sub4.west) -- (processing_sub4.west);
-\draw[arrow] (processing_bus_x |- processing_sub5.west) -- (processing_sub5.west);
 \draw[arrow] (processing_bus_x |- processing_recent.west) -- (processing_recent.west);
 
 \coordinate (analysis_bus_x) at ([xshift=-0.45cm]analysis_sub1.west);
@@ -139,7 +133,7 @@
     minimum width=2.3cm,
     minimum height=0.5cm,
     below=0.15cm of legend_operation
-] (legend_recent) {Advanced and Emerging Approaches};
+] (legend_recent) {Additional Approaches};
 
 \end{tikzpicture}
 
