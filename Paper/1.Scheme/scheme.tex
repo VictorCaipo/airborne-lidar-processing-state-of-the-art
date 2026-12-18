@@ -1,7 +1,7 @@
 \documentclass[tikz,border = 2pt]{standalone}
 
 \usepackage{tikz}
-\usetikzlibrary{arrows.meta, positioning}
+\usetikzlibrary{arrows.meta, calc, positioning}
 
 \begin{document}
 
@@ -10,37 +10,136 @@
         rectangle,
         draw,
         rounded corners,
-        minimum width=5.8cm,
-        minimum height=1.05cm,
+        fill=blue!12,
+        text width=3.0cm,
+        font=\small\bfseries,
+        minimum height=1.3cm,
         align=center
+    },
+    subbox/.style={
+        rectangle,
+        draw,
+        rounded corners,
+        fill=orange!20,
+        text width=2.7cm,
+        font=\small,
+        minimum height=0.9cm,
+        align=center,
+        inner xsep=5pt,
+        inner ysep=5pt
+    },
+    recentbox/.style={
+        rectangle,
+        draw,
+        rounded corners,
+        fill=green!18,
+        text width=2.7cm,
+        font=\small,
+        minimum height=0.9cm,
+        align=center,
+        inner xsep=5pt,
+        inner ysep=5pt
     },
     arrow/.style={
         -{Stealth},
         thick
     },
-    node distance=1.1cm
+    node distance=0.6cm
 ]
 
 \node[box] (acquisition)
 {Data Acquisition and Registration};
-
-\node[box, below=of acquisition] (generation)
+\node[box, right=of acquisition] (generation)
 {Point Cloud Generation};
-
-\node[box, below=of generation] (processing)
+\node[box, right=of generation] (processing)
 {Low-Level Data Processing};
-
-\node[box, below=of processing] (analysis)
+\node[box, right=of processing] (analysis)
 {High-Level Data Analysis};
 
-% Main connections
-\draw[arrow] (acquisition.south) -- (generation.north);
-\draw[arrow] (generation.south) -- (processing.north);
-\draw[arrow] (processing.south) -- (analysis.north);
+\node[subbox, below=of processing] (processing_sub1)
+{Full-waveform and echo processing};
+\node[subbox, below=of processing_sub1] (processing_sub2)
+{Geometric calibration};
+\node[subbox, below=of processing_sub2] (processing_sub3)
+{Radiometric correction};
+\node[subbox, below=of processing_sub3] (processing_sub4)
+{Radiometric normalization};
+\node[subbox, below=of processing_sub4] (processing_sub5)
+{Combining LiDAR and oblique-camera data};
+\node[recentbox, below=of processing_sub5] (processing_recent)
+{LiDAR preprocessing tools (e.g., QGIS)};
 
-% Direct connection
-\draw[arrow, rounded corners=4pt]
-    (acquisition.east) -- ++(1.2,0) |- (processing.east);
+\node[subbox, below=of analysis] (analysis_sub1)
+{Segmentation};
+\node[subbox, below=of analysis_sub1] (analysis_sub2)
+{Classification};
+\node[subbox, below=of analysis_sub2] (analysis_sub3)
+{Object detection and extraction};
+\node[subbox, below=of analysis_sub3] (analysis_sub4)
+{Feature extraction and parameter estimation};
+\node[subbox, below=of analysis_sub4] (analysis_sub5)
+{3D reconstruction and modelling};
+\node[recentbox, below=of analysis_sub5] (analysis_recent1)
+{Machine Learning techniques (e.g., SVM)};
+\node[recentbox, below=of analysis_recent1] (analysis_recent2)
+{Visual analytics framework};
+
+% Main workflow runs from left to right.
+\draw[arrow] (acquisition.east) -- (generation.west);
+\draw[arrow] (generation.east) -- (processing.west);
+\draw[arrow] (processing.east) -- (analysis.west);
+
+% Each processing stage branches to its vertically arranged substages.
+\coordinate (processing_bus_x) at ([xshift=-0.45cm]processing_sub1.west);
+\draw[thick] (processing.south) -- ++(0,-0.45) -| (processing_bus_x |- processing_sub1.west);
+\draw[thick] (processing_bus_x |- processing_sub1.west) -- (processing_bus_x |- processing_recent.west);
+\draw[arrow] (processing_bus_x |- processing_sub1.west) -- (processing_sub1.west);
+\draw[arrow] (processing_bus_x |- processing_sub2.west) -- (processing_sub2.west);
+\draw[arrow] (processing_bus_x |- processing_sub3.west) -- (processing_sub3.west);
+\draw[arrow] (processing_bus_x |- processing_sub4.west) -- (processing_sub4.west);
+\draw[arrow] (processing_bus_x |- processing_sub5.west) -- (processing_sub5.west);
+\draw[arrow] (processing_bus_x |- processing_recent.west) -- (processing_recent.west);
+
+\coordinate (analysis_bus_x) at ([xshift=-0.45cm]analysis_sub1.west);
+\draw[thick] (analysis.south) -- ++(0,-0.45) -| (analysis_bus_x |- analysis_sub1.west);
+\draw[thick] (analysis_bus_x |- analysis_sub1.west) -- (analysis_bus_x |- analysis_recent2.west);
+\draw[arrow] (analysis_bus_x |- analysis_sub1.west) -- (analysis_sub1.west);
+\draw[arrow] (analysis_bus_x |- analysis_sub2.west) -- (analysis_sub2.west);
+\draw[arrow] (analysis_bus_x |- analysis_sub3.west) -- (analysis_sub3.west);
+\draw[arrow] (analysis_bus_x |- analysis_sub4.west) -- (analysis_sub4.west);
+\draw[arrow] (analysis_bus_x |- analysis_sub5.west) -- (analysis_sub5.west);
+\draw[arrow] (analysis_bus_x |- analysis_recent1.west) -- (analysis_recent1.west);
+\draw[arrow] (analysis_bus_x |- analysis_recent2.west) -- (analysis_recent2.west);
+
+\coordinate (legend_center) at ($(acquisition.south)!0.5!(generation.south)+(0,-2cm)$);
+\node[font=\small\bfseries, below=0.7cm of legend_center] (legend_title) {Legend};
+\node[
+    draw,
+    fill=blue!12,
+    rounded corners,
+    font=\scriptsize,
+    minimum width=1.5cm,
+    minimum height=0.5cm,
+    below=0.25cm of legend_title
+] (legend_stage) {Main stage};
+\node[
+    draw,
+    fill=orange!20,
+    rounded corners,
+    font=\scriptsize,
+    minimum width=2.3cm,
+    minimum height=0.5cm,
+    below=0.15cm of legend_stage
+] (legend_operation) {Processing operation};
+\node[
+    draw,
+    fill=green!18,
+    rounded corners,
+    font=\scriptsize,
+    minimum width=2.3cm,
+    minimum height=0.5cm,
+    below=0.15cm of legend_operation
+] (legend_recent) {Advanced and Emerging Approaches};
 
 \end{tikzpicture}
 
