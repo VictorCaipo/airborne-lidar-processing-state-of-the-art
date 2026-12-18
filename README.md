@@ -21,7 +21,7 @@ This repository presents a short literature review of airborne LiDAR data proces
 **Research Area:** Airborne LiDAR, Point Cloud Processing, Remote Sensing, Machine Learning.
 
 <p align="center">
-  <a href="Paper/">
+  <a href="Paper/Airborne LiDAR data analysis.pdf">
     <strong>📥 Access the Research Paper</strong>
   </a>
 </p>
