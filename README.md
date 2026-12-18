@@ -1,8 +1,14 @@
 # Airborne LiDAR Data Analysis: A Short Review of the State of the Art
 
-\<p align="center">   \<strong>A structured overview of airborne LiDAR processing methodologies, from data acquisition to high-level analysis.\</strong> \</p>
+<p align="center">
+  <strong>A structured overview of airborne LiDAR processing methodologies, from data acquisition to high-level analysis.</strong>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Research-State%20of%20the%20Art-blue](https://img.shields.io/badge/Research-State%20of%20the%20Art-blue)" alt="Research">   \<img src="[https://img.shields.io/badge/Domain-Remote%20Sensing-green](https://img.shields.io/badge/Domain-Remote%20Sensing-green)" alt="Remote Sensing">   \<img src="[https://img.shields.io/badge/Topic-Airborne%20LiDAR-orange](https://img.shields.io/badge/Topic-Airborne%20LiDAR-orange)" alt="Airborne LiDAR"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Research-State%20of%20the%20Art-blue" alt="Research">
+  <img src="https://img.shields.io/badge/Domain-Remote%20Sensing-green" alt="Remote Sensing">
+  <img src="https://img.shields.io/badge/Topic-Airborne%20LiDAR-orange" alt="Airborne LiDAR">
+</p>
 
 ---
 
@@ -10,17 +16,15 @@
 
 This repository presents a short literature review of airborne LiDAR data processing and analysis. The paper examines different methodologies reported in the literature and proposes a structured classification of the main processing stages.
 
-\<p align="center">   \<img src="assets/paper-preview\.png" width="650" alt="First page of the research paper"> \</p>
-
-\<p align="center">
-&#x20; \<a href="paper/Airborne_LiDAR_Data_Analysis.pdf">
-&#x20;   \<strong>📥 Read the Full Paper (PDF)\</strong>
-&#x20; \</a>
-\</p>
-
-**Author:** Victor F. Caipo
-**Affiliation:** University of Ulm, Germany
+**Author:** Victor F. Caipo  
+**Affiliation:** University of Ulm, Germany  
 **Research Area:** Airborne LiDAR, Point Cloud Processing, Remote Sensing, Machine Learning.
+
+<p align="center">
+  <a href="Paper/">
+    <strong>📥 Access the Research Paper</strong>
+  </a>
+</p>
 
 ---
 
@@ -60,20 +64,18 @@ Extraction and interpretation of information from LiDAR-derived data, including:
 
 ---
 
-## 🗂️ Repository Contents
+## 🗂️ Repository Structure
 
 ```text
 airborne-lidar-processing-state-of-the-art/
 │
-├── assets/
-│   ├── paper-preview.png
-│   └── lidar-workflow.png
+├── Bibliografia/
+│   └── Literature sources and references
 │
-├── paper/
-│   └── Airborne_LiDAR_Data_Analysis.pdf
+├── Paper/
+│   └── Research paper (PDF and/or LaTeX source)
 │
-├── README.md
-└── LICENSE
+└── README.md
 ```
 
 ---
@@ -101,7 +103,8 @@ The proposed framework is intended as an organizational reference rather than a 
 ## 👤 Author
 
 **Victor F. Caipo**
-M.Sc. Mathematical Data Science
+
+M.Sc. Mathematical Data Science  
 University of Ulm, Germany
 
 ---
@@ -114,6 +117,6 @@ Caipo, V. F. *Airborne LiDAR Data Analysis: A Short Review of the State of the A
 
 ---
 
-\<p align="center">
-&#x20; \<sub>Academic literature review · 2026\</sub>
-\</p>
+<p align="center">
+  <sub>Academic literature review · 2026</sub>
+</p>
