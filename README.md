@@ -4,10 +4,9 @@
 
 This repository contains an independent literature review of airborne LiDAR data processing and analysis. The work examines representative methodologies reported in the scientific literature and proposes a structured classification of the main processing stages.
 
-The proposed framework organizes LiDAR data processing into four stages: data acquisition and registration, point cloud generation, low-level data processing, and high-level data analysis. Selected methodologies, including geometric calibration, radiometric correction, intensity normalization, and machine learning approaches, are examined and discussed.
+The proposed framework organizes LiDAR data processing into four stages: data acquisition and registration, point cloud generation, low-level data processing, and high-level data analysis. Selected methodologies, including geometric calibration, radiometric correction, intensity normalization, and machine learning approaches, are examined and discussed
 
-Keywords: Airborne LiDAR · Point Cloud Processing · Remote Sensing · Waveform Analysis · Machine Learning · Data Analysis
----
+**Keywords:** Airborne LiDAR · Point Cloud Processing · Remote Sensing · Waveform Analysis · Machine Learning · Data Analysis
 
 ## Research Paper
 
@@ -15,15 +14,11 @@ Keywords: Airborne LiDAR · Point Cloud Processing · Remote Sensing · Waveform
 
 **Author:** Victor F. Caipo
 
-**Affiliation:** University of Ulm, Germany
-
 **Research Area:** Remote Sensing, Point Cloud Processing, Airborne LiDAR, Machine Learning.
 
 **Document:** PDF | IEEE Conference Format
 
 [**Read the full research paper (PDF)**](Paper/Airborne%20LiDAR%20data%20analysis.pdf)
-
----
 
 ## 1. Introduction
 
@@ -32,8 +27,8 @@ Despite its widespread applications, differences in sensor configurations, acqui
 This review addresses this diversity by proposing a conceptual framework that organizes the principal stages involved in airborne LiDAR data processing and analysis.
 
 ## 2. Processing Framework
-The proposed classification consists of four main stages.
 
+The proposed classification consists of four main stages.
 1. Data Acquisition and Registration:
 This stage concerns the acquisition of laser measurements and the recording of backscattered signals. It includes different ranging principles and data recording technologies, such as discrete-return and full-waveform LiDAR systems.
 2. Point Cloud Generation:
@@ -50,7 +45,6 @@ The main contributions of this work are:
 3. An examination of selected machine learning applications in LiDAR data analysis.
 4. A comparative summary of reported results and contributions from selected scientific publications.
 The proposed framework is intended as an organizational reference rather than a universal processing pipeline. Its applicability depends on sensor characteristics, data representations, and specific analysis objectives.
----
 
 ## 4. Repository Structure
 ```text
@@ -66,14 +60,11 @@ airborne-lidar-processing-state-of-the-art/
 ```
 
 ## 5. Author
-**Victor F. Caipo**
-M.Sc. Mathematical Data Science  
-University of Ulm  
-Ulm, Germany
----
+**Victor F. Caipo**  
+M.Sc. Mathematical Data Science
 
-## 6. Citation
-If you wish to reference this work, please use the following citation:
-Caipo, V. F. (2026). *Airborne LiDAR Data Analysis: A Short Review of the State of the Art*. Independent literature review, University of Ulm, Germany.
+## 6. Suggested Citation
+Caipo, V. F. (2026). **Airborne LiDAR Data Analysis: A Short Review of the State of the Art**. Independent research project.
+
 ---
 *Independent research project · 2026*
